@@ -1,0 +1,175 @@
+.goa-container {
+    padding: 2rem;
+    background: linear-gradient(to right, #ffe0b2, #fff8e1);
+    min-height: 100vh;
+    text-align: center;
+    animation: fadeInPage 1s ease-in-out;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .goa-title {
+    font-size: 2.8rem;
+    color: #3e2723;
+    margin-bottom: 1rem;
+  }
+  
+  .goa-subtitle {
+    font-size: 1.2rem;
+    color: #4e342e;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .goa-image {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+  }
+  
+  .goa-info {
+    text-align: left;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #4e342e;
+  }
+  
+  .goa-info h2 {
+    margin-top: 2rem;
+    color: #bf360c;
+    font-size: 1.6rem;
+  }
+  
+  /* Animations */
+  .fade-in {
+    animation: fadeInUp 1s ease forwards;
+    opacity: 0;
+  }
+  
+  .slide-in {
+    animation: slideInBottom 1.2s ease forwards;
+    opacity: 0;
+  }
+  
+  .slide-in-bottom {
+    animation: slideInBottom 1.5s ease forwards;
+    opacity: 0;
+  }
+  
+  .slide-in-left {
+    animation: slideInLeft 1.2s ease forwards;
+    opacity: 0;
+  }
+  
+  .slide-in-right {
+    animation: slideInRight 1.3s ease forwards;
+    opacity: 0;
+  }
+  
+  .pulse {
+    animation: pulse 2.5s infinite;
+  }
+  
+  .stagger-list li {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: fadeInStagger 0.6s forwards;
+  }
+  
+  .stagger-list li:nth-child(1) { animation-delay: 0.4s; }
+  .stagger-list li:nth-child(2) { animation-delay: 0.7s; }
+  .stagger-list li:nth-child(3) { animation-delay: 1s; }
+  
+  /* Keyframes */
+  @keyframes fadeInPage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideInBottom {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes slideInLeft {
+    from { opacity: 0; transform: translateX(-50px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  @keyframes slideInRight {
+    from { opacity: 0; transform: translateX(50px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  @keyframes fadeInStagger {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+  }
+  
+  .book-now-btn {
+    margin-top: 2rem;
+    padding: 0.8rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: white;
+    background: linear-gradient(90deg, #ff9800, #ff5722);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1.2s ease forwards;
+    opacity: 0;
+  }
+  
+  .book-now-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Existing styles */
+.info-text {
+  font-size: 0.95rem;
+  color: #2f4f4f;
+  background-color: #f0f8ff;
+  padding: 8px 12px;
+  border-left: 4px solid #4682b4;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-style: italic;
+  display: inline-block;
+  max-width: 100%;
+  opacity: 0; /* start hidden for animation */
+  transform: translateY(10px); /* start slightly down */
+}
+
+/* Animation */
+.animated-fade-slide {
+  animation: fadeSlideIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

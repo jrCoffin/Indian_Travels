@@ -1,0 +1,145 @@
+/* Global Container */
+.home-container {
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-size: 500% 400%;
+  animation: gradientAnimation 15s ease infinite;
+  min-height: 100vh;
+}
+
+/* Smooth background image layers */
+.background-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  transition: opacity 0.3s ease-in-out; /* Faster transition */
+  z-index: -1;
+  will-change: opacity;
+}
+
+.bg-prev {
+  z-index: -2;
+}
+
+.bg-current {
+  z-index: -1;
+}
+
+/* Keyframes for gradient background (optional use) */
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Keyframes for fading up content */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Hero section */
+.hero {
+  background-image: linear-gradient(to bottom right, rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+                    url('/assets/india-hero.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #000;
+  padding: 4rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: fadeInUp 0.7s ease-out forwards; /* ⏩ Faster animation */
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  animation: fadeInUp 0.6s ease-out forwards; /* Faster fade */
+}
+
+/* Section below hero */
+.section {
+  margin-top: 3rem;
+  animation: fadeIn 0.8s ease-in;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Destination grid layout */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Destination card styles */
+.destination-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.destination-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.destination-card h3 {
+  margin-top: 0.8rem;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.destination-card p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-top: 0.4rem;
+}

@@ -1,0 +1,94 @@
+.kailash-container {
+  padding: 2rem;
+  background: linear-gradient(to right, #f3f4f6, #d1d8e0);
+  min-height: 100vh;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.kailash-container h1 {
+  font-size: 2.8rem;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.kailash-container p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 900px;
+  margin: 0 auto 2rem auto;
+  color: #333;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.kailash-image {
+  max-width: 800px;
+  width: 100%;
+  margin: 1rem 0;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 1.2s ease-in-out;
+}
+
+.kailash-info {
+  text-align: left;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #222;
+}
+
+.kailash-info h2 {
+  color: #2e4a62;
+  margin-top: 2rem;
+  font-size: 1.8rem;
+}
+
+.kailash-info ul {
+  padding-left: 1.2rem;
+  list-style-type: disc;
+  line-height: 1.6;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Existing styles */
+.info-text {
+  font-size: 0.95rem;
+  color: #2f4f4f;
+  background-color: #f0f8ff;
+  padding: 8px 12px;
+  border-left: 4px solid #4682b4;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-style: italic;
+  display: inline-block;
+  max-width: 100%;
+  opacity: 0; /* start hidden for animation */
+  transform: translateY(10px); /* start slightly down */
+}
+
+/* Animation */
+.animated-fade-slide {
+  animation: fadeSlideIn 0.6s ease-out forwards;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

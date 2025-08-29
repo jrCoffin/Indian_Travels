@@ -1,0 +1,341 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* PAGE LAYOUT */
+.login-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.4);
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt3XCgwAkdyaXAMKH2PCLykfMAvbpGUaOzSA&s');
+  background-size: cover;
+  background-position: center;
+}
+
+/* TEXT STYLES */
+.login-welcome {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.7);
+  animation: fadeInDown 0.7s ease-out both;
+  text-align: center;
+}
+
+.login-subtext {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #f6fafd;
+  max-width: 360px;
+  line-height: 1.4;
+  animation: fadeInDown 0.8s ease-out both;
+  animation-delay: 0.2s;
+  text-align: center;
+}
+
+/* FORM STYLING */
+form {
+  width: 100%;
+  max-width: 340px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2);
+  animation: fadeInUp 0.7s ease-out both;
+  animation-delay: 0.4s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* INPUT STYLING */
+form input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+form input:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.2);
+  outline: none;
+}
+
+/* BUTTON STYLING */
+form button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.5rem;
+  background-color: #0077ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s, transform 0.1s;
+  position: relative;
+  overflow: hidden;
+}
+
+form button:hover {
+  background-color: #005dd1;
+  transform: translateY(-1px);
+}
+
+form button:active {
+  transform: scale(0.98);
+}
+
+form button::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255,255,255,0.3);
+  top: 0;
+  left: -100%;
+  transition: all 0.4s ease;
+}
+
+form button:hover::after {
+  left: 0;
+}
+
+/* ERROR MESSAGE */
+form p {
+  margin-top: 1rem;
+  color: #d32f2f;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* ICON EFFECT */
+.login-form input {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateX(20px) translateY(-50%);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.login-form input:focus + .input-icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* KEYFRAMES */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+@media (max-width: 768px) {
+  .login-welcome {
+    font-size: 2rem;
+  }
+
+  .login-subtext {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+
+  form {
+    max-width: 90%;
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-welcome {
+    font-size: 1.8rem;
+  }
+
+  .login-subtext {
+    font-size: 0.95rem;
+  }
+
+  form input,
+  form button {
+    font-size: 0.95rem;
+    padding: 0.65rem;
+  }
+}
+
+/* Background animation effect */
+
+@keyframes backgroundZoom {
+  0% {
+    transform: scale(1) translate(0);
+  }
+
+  50%{
+    transform: scale(1.05) translate(-10px);
+  }
+
+  100% {
+    transform: scale(1) translate(0);
+  }
+}
+
+.login-page {
+  animation: backgroundZoom 20s ease-in-out infinite;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.login-page::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  /* background: rgba(0, 0, 0, 0.4); */
+  z-index: 0;
+}
+
+.login-page > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Text fade and slide-in animation */
+@keyframes fadeSliddeIn {
+  0% {
+    opacity: 0;
+    transform: translate(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0);
+  }
+}
+
+.login-page h2,
+.login-page label,
+.login-page input,
+.login-page button {
+  animation: fadeSlideIn 1s ease forwards;
+  opacity: 0; /* Start hidden until animated in */
+}
+
+/* Add delay for staggered effect */
+.login-page h2 {
+  animation-delay: 0.2s;
+}
+
+.login-page label:nth-of-type(1),
+.login-page input[type="email"] {
+  animation-delay: 0.4s;
+}
+
+.login-page label:nth-of-type(2),
+.login-page input[type="password"] {
+  animation-delay: 0.6s;
+}
+
+.login-page button {
+  animation-delay: 0.8s;
+}
+
+/* ✅ Fix the keyframes typo */
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ✨ Glow and pulse for h2 (Login text) */
+@keyframes glowPulse {
+  0% {
+    text-shadow: 0 0 4px #3ac5f2, 0 0 8px #2c67f2, 0 0 12px #5e8fff;
+  }
+  50% {
+    text-shadow: 0 0 8px #2c67f2, 0 0 16px #3ac5f2, 0 0 24px #5e8fff;
+  }
+  100% {
+    text-shadow: 0 0 4px #3ac5f2, 0 0 8px #2c67f2, 0 0 12px #5e8fff;
+  }
+}
+
+
+/* ✨ Breathing effect for button */
+@keyframes breatheButton {
+  0%, 100% {
+    transform: scale(1);
+    letter-spacing: 0.5px;
+  }
+  50% {
+    transform: scale(1.05);
+    letter-spacing: 2px;
+  }
+}
+
+/* ✨ Shimmer effect for label text */
+@keyframes shimmerText {
+  0%, 100% {
+    color: #fff;
+  }
+  50% {
+    color: #00f7ff;
+  }
+}
+
+/* Apply enhanced animations */
+form h2 {
+  animation: fadeSlideIn 1s ease forwards, glowPulse 2.5s ease-in-out infinite;
+  animation-delay: 0.2s;
+  color: #e6f7ff;
+  text-shadow: 0 0 6px rgba(58, 197, 242, 0.7), 0 0 12px rgba(44, 103, 242, 0.5);
+}
+
+
+form label {
+  animation: fadeSlideIn 1s ease forwards, shimmerText 3s ease-in-out infinite;
+  font-weight: bold;
+  color: #fff;
+}
+
+form button {
+  animation: fadeSlideIn 1s ease forwards, breatheButton 2.5s ease-in-out infinite;
+  background-color: #0077ff;
+  color: #fff;
+}
+
+
+
