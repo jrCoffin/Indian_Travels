@@ -20,7 +20,7 @@ React_India_Traveling_Site/
 Make sure you have installed:
 - [Node.js](https://nodejs.org/) (>= 16.x recommended)  
 - [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)  
-- [MongoDB](https://www.mongodb.com/) (local or Atlas cloud)  
+- [MongoDB](https://www.mongodb.com/) (locally or Atlas cloud)  
 - Git  
 
 ---
